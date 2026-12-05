@@ -8,10 +8,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0071-simplify-path](https://github.com/Raja-builds/https-github.com-Raja-builds-Leetcode_Problem/tree/master/0071-simplify-path) |
 | [1768-merge-strings-alternately](https://github.com/Raja-builds/Leetcode_Problem/tree/master/1768-merge-strings-alternately) |
+| [2390-removing-stars-from-a-string](https://github.com/Raja-builds/Leetcode_Problem/tree/master/2390-removing-stars-from-a-string) |
 ## Stack
 |  |
 | ------- |
 | [0071-simplify-path](https://github.com/Raja-builds/https-github.com-Raja-builds-Leetcode_Problem/tree/master/0071-simplify-path) |
+| [2390-removing-stars-from-a-string](https://github.com/Raja-builds/Leetcode_Problem/tree/master/2390-removing-stars-from-a-string) |
 ## Linked List
 |  |
 | ------- |
@@ -37,4 +39,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0977-squares-of-a-sorted-array](https://github.com/Raja-builds/Leetcode_Problem/tree/master/0977-squares-of-a-sorted-array) |
+## Simulation
+|  |
+| ------- |
+| [2390-removing-stars-from-a-string](https://github.com/Raja-builds/Leetcode_Problem/tree/master/2390-removing-stars-from-a-string) |
 <!---LeetCode Topics End-->
