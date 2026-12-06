@@ -6,12 +6,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Raja-builds/Leetcode_Problem/tree/master/0020-valid-parentheses) |
 | [0071-simplify-path](https://github.com/Raja-builds/https-github.com-Raja-builds-Leetcode_Problem/tree/master/0071-simplify-path) |
 | [1768-merge-strings-alternately](https://github.com/Raja-builds/Leetcode_Problem/tree/master/1768-merge-strings-alternately) |
 | [2390-removing-stars-from-a-string](https://github.com/Raja-builds/Leetcode_Problem/tree/master/2390-removing-stars-from-a-string) |
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Raja-builds/Leetcode_Problem/tree/master/0020-valid-parentheses) |
 | [0071-simplify-path](https://github.com/Raja-builds/https-github.com-Raja-builds-Leetcode_Problem/tree/master/0071-simplify-path) |
 | [2390-removing-stars-from-a-string](https://github.com/Raja-builds/Leetcode_Problem/tree/master/2390-removing-stars-from-a-string) |
 ## Linked List
@@ -43,4 +45,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2390-removing-stars-from-a-string](https://github.com/Raja-builds/Leetcode_Problem/tree/master/2390-removing-stars-from-a-string) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Raja-builds/Leetcode_Problem/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
