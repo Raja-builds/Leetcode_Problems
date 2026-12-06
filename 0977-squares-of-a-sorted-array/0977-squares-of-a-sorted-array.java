@@ -5,7 +5,7 @@ class Solution {
        int right = nums.length-1;
        int k =nums.length-1;
        while(left<=right){
-        
+        // comparing abs values cuz may be values with negative signs can have larget squares
         if(Math.abs(nums[left])<Math.abs(nums[right])){
             arr[k]=nums[right]*nums[right];
             k--;
